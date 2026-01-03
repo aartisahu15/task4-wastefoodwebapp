@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2 class="logo">Food Donation</h2>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="list.html">Donations</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Donation List</h1>
+        <p>Manage donation items dynamically</p>
+    </header>
+
+    <section class="list-container">
+        <input type="text" id="donationInput" placeholder="Enter food item">
+        <button id="addDonationBtn">Add</button>
+
+        <ul id="donationList"></ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

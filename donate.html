@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate Food</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2 class="logo">Food Donation</h2>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="list.html">Donations</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Donate Food</h1>
+        <p>Help others by donating surplus food</p>
+    </header>
+
+    <div class="form-container">
+        <form id="donationForm">
+
+            <label>Your Name</label>
+            <input type="text" id="name" required>
+
+            <label>Email</label>
+            <input type="email" id="email" required>
+
+            <label>Food Item</label>
+            <input type="text" id="food" required>
+
+            <label>Quantity</label>
+            <input type="number" id="quantity" required>
+
+            <label>Address</label>
+            <textarea id="address" required></textarea>
+
+            <button type="submit">Submit Donation</button>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

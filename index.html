@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Donation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h2 class="logo">Food Donation</h2>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="list.html">Donations</a></li>
+        </ul>
+    </nav>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Welcome</h1>
+        <p>Donate surplus food and help someone in need today.</p>
+    </header>
+
+    <!-- CLEAN HOME SECTION -->
+    <section class="home-content">
+        <div class="hero-image">
+    <img src="donationbox.jpg" alt="Food Donation Illustration">
+</div>
+
+        <h2>Waste Food Management & Donation App</h2>
+        <p>This platform connects food donors with people in need. Reduce food waste and help the community.</p>
+
+        <a href="donate.html">
+            <button>Donate Now</button>
+        </a>
+        <a href="list.html">
+            <button style="margin-left: 10px; background:#1d5c38;">View Donations</button>
+        </a>
+    </section>
+
+    <section class="quiz-section">
+    <h2>Quick Food Waste Awareness Quiz</h2>
+
+    <p id="question">Question will appear here</p>
+
+    <div class="options">
+        <button class="option">Option 1</button>
+        <button class="option">Option 2</button>
+        <button class="option">Option 3</button>
+        <button class="option">Option 4</button>
+    </div>
+
+    <button id="nextBtn">Next Question</button>
+
+    <p id="score"></p>
+</section>
+
+<section class="api-section">
+    <h2>Did You Know? </h2>
+    <p id="joke">Click the button to load a fun fact!</p>
+    <button id="jokeBtn">Get a Random Joke</button>
+</section>
+
+<section class="about-section">
+    <h2>About Me</h2>
+    <p>
+        I am a Computer Science Engineering student passionate about web development.
+        This project focuses on reducing food waste by connecting donors with people in need.
+    </p>
+</section>
+
+<section class="projects-section">
+    <h2>Projects</h2>
+    <ul>
+        <li><strong>Waste Food Management & Donation App</strong> – HTML, CSS, JavaScript</li>
+        <li>Interactive Quiz App – JavaScript DOM</li>
+        <li>API Integration Demo – Fetch API</li>
+    </ul>
+</section>
+
+<section class="product-section">
+    <h2>Available Food Items</h2>
+
+    <div class="controls">
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="veg">Vegetarian</option>
+            <option value="nonveg">Non-Vegetarian</option>
+            <option value="packaged">Packaged</option>
+        </select>
+
+        <select id="sortSelect">
+            <option value="default">Sort By</option>
+            <option value="quantity">Quantity</option>
+            <option value="rating">Rating</option>
+        </select>
+    </div>
+
+    <div id="productList" class="product-list"></div>
+</section>
+
+
+
+
+</body>
+</html>
